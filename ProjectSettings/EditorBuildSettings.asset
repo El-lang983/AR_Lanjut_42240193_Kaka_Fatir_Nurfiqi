@@ -11,9 +11,12 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/P2_TrackingDiagnosticsScene.unity
     guid: 9536f1554a6ab5647bb9c663478b9e54
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/P3_ShaderRenderingScene.unity
     guid: dc6f942b59bc07e4295898eaf802c015
+  - enabled: 1
+    path: Assets/Scenes/Tugas2_P4P7_Scene.unity
+    guid: 6438c99d95730c342b9dec49cb794563
   m_configObjects:
     UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 1b6ccdf3b63bf384abcbb4715413100b, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
