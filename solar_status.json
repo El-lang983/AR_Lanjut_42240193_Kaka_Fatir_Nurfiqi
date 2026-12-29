@@ -1,0 +1,8 @@
+{
+  "lokasi": "Cirebon",
+  "panel_max_watt": 100,
+  "panel_efficiency": 0.20,
+  "weather_factor": 0.90,
+  "default_tilt_deg": 20,
+  "keterangan": "Cerah berawan - kondisi optimal"
+}
